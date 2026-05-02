@@ -15,7 +15,7 @@
     "aws-sdk": "^2.1445.0",
     "dotenv-safe": "^8.2.0",
     "unzipper": "^0.10.14",
-    "uuid": "^9.0.0"
+    "uuid": "^14.0.0"
   },
   "devDependencies": {
     "@types/unzipper": "^0.10.6",
